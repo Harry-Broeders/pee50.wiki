@@ -1,42 +1,33 @@
-# Welcome
+# PEE50 - Project Elektrotechniek 5
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om studiemateriaal voor de cursus "PEE50 - Project Elektrotechniek 5" te verspreiden.
 
-## Wiki features
+De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/pee50/issues) aan.
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
+## Cursushandleiding
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+- [Cursushandleiding\_PEE50.pdf](Cursushandleiding/Cursushandleiding_PEE50.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding\_PEE50\_ebook.pdf](Cursushandleiding/Cursushandleiding_PEE50_ebook.pdf) om online te bekijken.
 
-Go ahead and try:
+## Projecthandboek Elektrotechniek
 
-```
-$ git clone https://bitbucket.org/HR_ELEKTRO/pee50.git/wiki
-```
+- [Projecthandboek.pdf](Projecthandboek/Projecthandboek.pdf) om dubbelzijdig af te drukken.
+- [Projecthandboek\_ebook.pdf](Projecthandboek/Projecthandboek_ebook.pdf) om online te bekijken.
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+## Presentatie
 
-## Syntax highlighting
+De presentatie die is gegeven bij de introductie van het project kun je hier vinden:
 
+- *Volgt nog ...*
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
+## Assessment
 
-[Pygments]: http://pygments.org/
+Uitleg over de procedure die gevolgd wordt bij het assessment en de rubric die gebruikt wordt bij de beoordeling kun je hier vinden:
 
+- [ToelichtingAssessmentPEE50.pdf](HandleidingAssessment/ToelichtingAssessmentPEE50.pdf).
+- [HandleidingAssessmentPEE50.pdf](HandleidingAssessment/HandleidingAssessmentPEE50.pdf).
 
-Here's an example of some Python code:
+De bij het assessment gebruikte formulieren kun je hier vinden:
 
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+- [Beoordelingsformulier_self_and_peer_assessments_PEE50.docx](Formulieren/Beoordelingsformulier_self_and_peer_assessments_PEE50.docx). Dit formulier vul je voorafgaand aan het assessment zelf in.
+- [Beoordelingsformulier_PEE50.docx](Formulieren/Beoordelingsformulier_PEE50.docx). Dit formulier wordt bij het assessment door de assessoren ingevuld.
