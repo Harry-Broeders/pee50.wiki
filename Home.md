@@ -24,8 +24,8 @@ De presentatie die is gegeven bij de introductie van het project kun je hier vin
 
 Uitleg over de procedure die gevolgd wordt bij het assessment en de rubric die gebruikt wordt bij de beoordeling kun je hier vinden:
 
-- [ToelichtingAssessmentPEE50.pdf](HandleidingAssessment/ToelichtingAssessmentPEE50.pdf).
-- [HandleidingAssessmentPEE50.pdf](HandleidingAssessment/HandleidingAssessmentPEE50.pdf).
+- [HandleidingAssessment\_PEE50.pdf](HandleidingAssessment/HandleidingAssessment_PEE50.pdf) om dubbelzijdig af te drukken.
+- [HandleidingAssessment\_PEE50\_ebook.pdf](HandleidingAssessment/HandleidingAssessment_PEE50_ebook.pdf) om online te bekijken.
 
 De bij het assessment gebruikte formulieren kun je hier vinden:
 
