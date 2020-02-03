@@ -18,7 +18,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 De presentatie die is gegeven bij de introductie van het project kun je hier vinden:
 
-- [Kick\_off\_PEE50\_2019-2020.pptx](Presentaties/Kick_off_PEE50_2019-2020.pptx) *Is nog niet af ...*
+- [Kick\_off\_PEE50\_2019-2020.pptx](Presentaties/Kick_off_PEE50_2019-2020.pptx) 
 
 ## Assessment
 
