@@ -31,3 +31,7 @@ De bij het assessment gebruikte formulieren kun je hier vinden:
 
 - [Beoordelingsformulier_self_and_peer_assessments_PEE50.docx](Formulieren/Beoordelingsformulier_self_and_peer_assessments_PEE50.docx). Dit formulier vul je voorafgaand aan het assessment zelf in.
 - [Beoordelingsformulier_PEE50.docx](Formulieren/Beoordelingsformulier_PEE50.docx). Dit formulier wordt bij het assessment door de assessoren ingevuld.
+
+## Extra informatie
+
+Als een projectgroep een private repository op bitbucket wil gebruiken (een private repository is bij gratis gebruik beperkt), dan kan dat door ons aangemaakt worden (wij hebben als hogeschool een university license).  Stuur een verzoek naar [J.Z.M.Broeders@hr.nl](mailto:J.Z.M.Broeders@hr.nl).
