@@ -14,10 +14,19 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [Projecthandboek.pdf](Projecthandboek/Projecthandboek.pdf) om dubbelzijdig af te drukken.
 - [Projecthandboek\_ebook.pdf](Projecthandboek/Projecthandboek_ebook.pdf) om online te bekijken.
 
+## Template projectdocumentatie
+
+- [Template Projectdocumentatie](Projecthandboek/Template_Projectdocument_28-01-2018.docx) 
+
 ## Presentatie
 
 De presentatie die is gegeven bij de introductie van het project kun je hier vinden:
- volgt;
+
+- [Kick_off_PEE50_2020-2021.pptx](Presentaties/Kick_off_PEE50_2020-2021.pptx)
+
+Inschrijven voor de projecten:
+
+- [Inschrijfformulier](https://forms.office.com/Pages/ResponsePage.aspx?id=zrpvyrp8U02GgaBihPf_Rg53_Qnzy5RLqMzgh7N0GcdURjNaNVdDSDRaQlJXNTVFTTRBNlpNSkU3Ti4u)
 
 ## Assessment
 
