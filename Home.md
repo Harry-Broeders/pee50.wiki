@@ -17,6 +17,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 ## Presentatie
 
 De presentatie die is gegeven bij de introductie van het project kun je hier vinden:
+
 - [Presentaties/Kick_off_PEE50_2020-2021.pptx](Presentaties/Kick_off_PEE50_2020-2021.pptx)
 
 ## Assessment
