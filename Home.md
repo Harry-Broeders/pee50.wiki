@@ -20,6 +20,10 @@ De presentatie die is gegeven bij de introductie van het project kun je hier vin
 
 - [Kick_off_PEE50_2020-2021.pptx](Presentaties/Kick_off_PEE50_2020-2021.pptx)
 
+Inschrijven voor de projecten:
+
+- [Inschrijfformulier](https://forms.office.com/Pages/ResponsePage.aspx?id=zrpvyrp8U02GgaBihPf_Rg53_Qnzy5RLqMzgh7N0GcdURjNaNVdDSDRaQlJXNTVFTTRBNlpNSkU3Ti4u)
+
 ## Assessment
 
 Uitleg over de procedure die gevolgd wordt bij het assessment en de rubric die gebruikt wordt bij de beoordeling kun je hier vinden:
