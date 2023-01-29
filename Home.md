@@ -22,7 +22,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 De presentatie die is gegeven bij de introductie van het project kun je hier vinden:
 
-- [Kick_off_PEE50_2021-2022.pptx](Presentaties/Kick_off_PEE50_2021-2022.pptx)
+- [Kick_off_PEE50_2022-2023.pptx](Presentaties/Kick_off_PEE50_2022-2023.pptx)
 
 ## Assessment
 
