@@ -33,8 +33,7 @@ Uitleg over de procedure die gevolgd wordt bij het assessment en de rubric die g
 
 De bij het assessment gebruikte formulieren kun je hier vinden:
 
-- [Beoordelingsformulier_self_and_peer_assessments_PEE50.docx](Formulieren/Beoordelingsformulier_self_and_peer_assessments_PEE50.docx). Dit formulier vul je voorafgaand aan het assessment zelf in.
-- [Beoordelingsformulier_PEE50.docx](Formulieren/Beoordelingsformulier_PEE50.docx). Dit formulier wordt bij het assessment door de assessoren ingevuld.
+- [Beoordelingsformulier_PEE50.docx](Formulieren/Beoordelingsformulier_PEE50_2.docx). Dit formulier wordt bij het assessment door de assessoren ingevuld.
 
 ## Extra informatie
 
