@@ -2,6 +2,8 @@
 
 Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om studiemateriaal voor de cursus "PEE50 - Project Elektrotechniek 5" te verspreiden.
 
+**Deze cursus wordt niet meer aangeboden en is voor het laatst in het studiejaar 2022-2023 gegeven en vervangen door [PEE51](https://bitbucket.org/HR_ELEKTRO/pee51/wiki/Home).**
+
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/pee50/issues) aan.
 
 ## Cursushandleiding
