@@ -1,6 +1,6 @@
 # PEE50 - Project Elektrotechniek 5
 
-Deze repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en werd gebruikt om studiemateriaal voor de *niet meer bestaande* cursus "PEE50 - Project Elektrotechniek 5" te verspreiden.
+Deze repository was bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en werd gebruikt om studiemateriaal voor de *niet meer bestaande* cursus "PEE50 - Project Elektrotechniek 5" te verspreiden.
 
 **Deze cursus wordt niet meer aangeboden en is voor het laatst in het studiejaar 2022-2023 gegeven en vervangen door [PEE5](https://github.com/HR-ELEKTRO/pee5/wiki/Home).**
 
